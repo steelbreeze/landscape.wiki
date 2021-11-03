@@ -5,7 +5,7 @@ This Wiki shows some common patterns and idioms while using the combination of s
 To create a label for a dimension, create the following function:
 ```javascript
 function labelled(key) {
-	return value => [{ key: 'Label', value: key, predicate: () => true }, { key, value, predicate: row => row['position'] === value }]
+	return value => [{ key: "Label", value: key, predicate: () => true }, { key, value, predicate: row => row['position'] === value }]
 }
 ```
 Then use it in the last parameter of the dimension function:
